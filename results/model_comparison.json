@@ -1,0 +1,16 @@
+{
+  "evaluation_dataset_size": 1000,
+  "base_model": {
+    "exact_match_accuracy": 4.1,
+    "correct_predictions": 41
+  },
+  "fine_tuned_model": {
+    "exact_match_accuracy": 77.0,
+    "correct_predictions": 770,
+    "sql_syntax_validity": 99.4
+  },
+  "improvement_percentage_points": 72.9,
+  "training_steps": 300,
+  "training_loss": 0.1125625952,
+  "validation_loss": 0.0437468253
+}
